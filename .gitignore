@@ -1,0 +1,6 @@
+﻿# datasets
+*.csv
+base_dataset/
+
+# jupyter
+.ipynb_checkpoints/
